@@ -2,14 +2,17 @@
 ENT.Teams
 ```
 ^This is usually an array of strings i.e. for my antlion its: ENT.Teams = {"GBOT_EVIL", "GBOT_ALIEN"}.
+***
 ```lua
 ENT.EyeHeight
 ```
 ^This is usually a number i.e. for my antlion its: 24.
+***
 ```lua
 ENT:Tick()
 ```
 ^This is a function called by base_gbot automatically that runs every 0.01 seconds while not possessed / controlled.
+***
 ```lua
 ENT:PossessedTick(moveDir, plr)
 ```
