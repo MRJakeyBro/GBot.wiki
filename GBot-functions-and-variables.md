@@ -2,7 +2,7 @@
 ENT.Teams
 ```
 ^This is usually an array of strings i.e. for my antlion its: ENT.Teams = {"GBOT_EVIL", "GBOT_ALIEN"}.
----------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 ```lua
 ENT.EyeHeight
 ```
