@@ -1,0 +1,1 @@
+If you have any questions or requests feel free to make a discussion on the [gbot steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=3599895778) or if its a bug an issue on the issue tracker github thing
