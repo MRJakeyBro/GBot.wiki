@@ -7,7 +7,7 @@ if not GBOT then return end
 AddCSLuaFile()
 
 --this defines the base entity, the name of the ent in the spawnmenu and whether or not its spawnable
-ENT.Base	= "base_gbot"
+ENT.Base		= "base_gbot"
 ENT.PrintName	= "Antlion"
 ENT.Spawnable	= true
 
