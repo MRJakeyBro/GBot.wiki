@@ -1,5 +1,5 @@
 ```lua
-ENT.Teams
+<img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/9ed79524-b7a4-450a-b39d-b427b3e34df6" />ENT.Teams
 ```
 ^This is usually an array of strings i.e. for my antlion its: ENT.Teams = {"GBOT_EVIL", "GBOT_ALIEN"}.
 ***
