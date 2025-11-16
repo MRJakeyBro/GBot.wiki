@@ -25,6 +25,7 @@ ENT:PossessedTick(moveDir, plr)
 ```lua
 ENT:Step(targetPos, args)
 ```
+‎‎ <img src="https://github.com/user-attachments/assets/3f7aa554-d533-4d47-ad82-1bf9acf25f1b" width="16" i="serverfunc.png">
 ^This requires a lot more explaining, targetPos is usually a worldspace vector i.e. the player's / enemy's position, args however is a dectionary and its possible arguments are:
  - Speed - A number which defaults to 400,
  - Acceleration - A number which defaults to 800,
@@ -47,34 +48,41 @@ target, ENT:GetBestTarget(args)
 ```lua
 ENT:Activity(ACT)
 ```
+‎‎ <img src="https://github.com/user-attachments/assets/3f7aa554-d533-4d47-ad82-1bf9acf25f1b" width="16" i="serverfunc.png">
 ^This will set the current activity (animation) to ACT which is usually https://wiki.facepunch.com/gmod/Enums/ACT but can be any number.
 ***
 ```lua
 ENT:Sequence(seq, spd[optional])
 ```
+‎‎ <img src="https://github.com/user-attachments/assets/3f7aa554-d533-4d47-ad82-1bf9acf25f1b" width="16" i="serverfunc.png">
 ^This will set the current sequence (animation) to the input i.e. "walk" or "run" as string, usually defined by model so activity is recommended, spd is a number, not required though.
 ***
 ```lua
 ENT:DealDamage(target, dmg, type)
 ```
+‎‎ <img src="https://github.com/user-attachments/assets/8d149d8b-131e-4c00-87d3-22618db78ea6" width="16" i="serverclientfunc.png">
 ^This will damage entity target with a damage value of dmg and a DMG_TYPE of type, see https://wiki.facepunch.com/gmod/Enums/DMG for the DMG enum.
 ***
 ```lua
 GBOT.AddNextbot(ENT, classname, category)
 ```
+‎‎ <img src="https://github.com/user-attachments/assets/8d149d8b-131e-4c00-87d3-22618db78ea6" width="16" i="serverclientfunc.png">
 ^This will register an entity along with adding it to the spawnmenu, ENT is just ENT the dictionary in entity scripts, classname is the classname or filename of the entity, the category is what category to add to in the spawnmenu leave that argument nil for base GBOT as the category.
 ***
 ```lua
 path, GBOT.Pathfind(ent, pos, args)
 ```
+‎‎ <img src="https://github.com/user-attachments/assets/3f7aa554-d533-4d47-ad82-1bf9acf25f1b" width="16" i="serverfunc.png">
 ^This is mainly internal, shares args with the Step function, returns path.
 ***
 ```lua
 GBOT.DrawPath(path)
 ```
+‎‎ <img src="https://github.com/user-attachments/assets/8d149d8b-131e-4c00-87d3-22618db78ea6" width="16" i="serverclientfunc.png">
 ^This is mainly internal + debug, takes in the same path input as GBOT.Pathfind outputs
 ***
 ```lua
 GBOT.EndControl(ent, plr)
 ```
+‎‎ <img src="https://github.com/user-attachments/assets/3f7aa554-d533-4d47-ad82-1bf9acf25f1b" width="16" i="serverfunc.png">
 ^This is mainly internal, used to cancel controlling / possessing.
