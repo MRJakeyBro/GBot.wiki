@@ -231,6 +231,7 @@ end
 GBOT.AddNextbot(ENT, "npc_gbot_template", "template")
 ```
 
+***
 Here is an uncommented version in-case you want it:
 
 ```lua
