@@ -34,7 +34,7 @@ its recommended to run this every frame.
 ```lua
 ENT:GetBestTarget(args)
 ```
-‎‎ <img src="https://github.com/user-attachments/assets/5db07a22-e1ab-4e94-8e9a-6557d4842f23" width="16" i="serverclientvar.png">
+‎‎ <img src="https://github.com/user-attachments/assets/8d149d8b-131e-4c00-87d3-22618db78ea6" width="16" i="serverclientfunc.png">
 ^This also requires a lot more explaining, args is a dictionary and its possible arguments are:
  - TargetClass - An array which defaults to {"player"},
  - TargetTeams - An array which defaults to {}, this checks the same strings as ENT.Teams,
