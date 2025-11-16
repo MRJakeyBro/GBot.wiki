@@ -307,7 +307,7 @@ function ENT:SharedMove(jump)
 end
 
 function ENT:Attack(target)
-	self:Activity( ACT_MELEE_ATTACK1 ) --GBOT function
+	self:Activity( ACT_MELEE_ATTACK1 )
 	self:EmitSound( "npc/antlion/attack_single" .. math.random(1, 3) .. ".wav", 75 )
 
 	for i = 1, 50 do
