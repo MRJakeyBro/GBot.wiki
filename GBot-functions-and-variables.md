@@ -1,7 +1,7 @@
 ```lua
 ENT.Teams
 ```
-<p><img src="https://github.com/user-attachments/assets/5db07a22-e1ab-4e94-8e9a-6557d4842f23" width="32"></p>
+‎ <img src="https://github.com/user-attachments/assets/5db07a22-e1ab-4e94-8e9a-6557d4842f23" width="32">
 ^This is usually an array of strings i.e. for my antlion its: ENT.Teams = {"GBOT_EVIL", "GBOT_ALIEN"}.
 ***
 ```lua
