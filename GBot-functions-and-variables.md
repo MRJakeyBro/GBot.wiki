@@ -13,11 +13,13 @@ ENT.EyeHeight
 ```lua
 ENT:Tick()
 ```
+‎‎ <img src="https://github.com/user-attachments/assets/3f7aa554-d533-4d47-ad82-1bf9acf25f1b" width="16" i="serverfunc.png">
 ^This is a function called by base_gbot automatically that runs every 0.01 seconds while not possessed / controlled.
 ***
 ```lua
 ENT:PossessedTick(moveDir, plr)
 ```
+‎‎ <img src="https://github.com/user-attachments/assets/3f7aa554-d533-4d47-ad82-1bf9acf25f1b" width="16" i="serverfunc.png">
 ^This is a function called by base_gbot automatically that runs every 0.01 seconds while being possessed / controlled.
 ***
 ```lua
