@@ -49,7 +49,7 @@ target, ENT:GetBestTarget(args)
 ENT:Activity(ACT)
 ```
 ‎‎ <img src="https://github.com/user-attachments/assets/3f7aa554-d533-4d47-ad82-1bf9acf25f1b" width="16" i="serverfunc.png">
-^This will set the current activity (animation) to ACT which is usually https://wiki.facepunch.com/gmod/Enums/ACT but can be any number.
+^This will set the current activity (animation) to ACT which is usually [ACT ENUM](https://wiki.facepunch.com/gmod/Enums/ACT) but can be any number.
 ***
 ```lua
 ENT:Sequence(seq, spd[optional])
@@ -61,7 +61,7 @@ ENT:Sequence(seq, spd[optional])
 ENT:DealDamage(target, dmg, type)
 ```
 ‎‎ <img src="https://github.com/user-attachments/assets/8d149d8b-131e-4c00-87d3-22618db78ea6" width="16" i="serverclientfunc.png">
-^This will damage entity target with a damage value of dmg and a DMG_TYPE of type, see https://wiki.facepunch.com/gmod/Enums/DMG for the DMG enum.
+^This will damage entity target with a damage value of dmg and a DMG_TYPE of type, see [DMG ENUM](https://wiki.facepunch.com/gmod/Enums/DMG) for the DMG enum.
 ***
 ```lua
 GBOT.AddNextbot(ENT, classname, category)
