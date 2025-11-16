@@ -1,5 +1,4 @@
-![logo](https://github.com/user-attachments/assets/9ed79524-b7a4-450a-b39d-b427b3e34df6)
-***
+<img width="64" height="64" alt="serverclientvar" src="https://github.com/user-attachments/assets/5db07a22-e1ab-4e94-8e9a-6557d4842f23" />
 ```lua
 ENT.Teams
 ```
