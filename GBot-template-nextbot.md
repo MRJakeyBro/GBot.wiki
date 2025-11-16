@@ -1,4 +1,5 @@
-This is the main template nextbot for making new gbots:
+This is the main template nextbot for making new gbots,
+if anything here you don't understand or are not sure about its either in the [gmod wiki](https://wiki.facepunch.com/gmod) or on the [gbot variables and functions page](https://github.com/MRJakeyBro/GBot/wiki/GBot-functions-and-variables).
 
 ```lua
 --these top two lines are required and should be used in every gbot script
@@ -6,7 +7,7 @@ if not GBOT then return end
 AddCSLuaFile()
 
 --this defines the base entity, the name of the ent in the spawnmenu and whether or not its spawnable
-ENT.Base		= "base_gbot"
+ENT.Base	= "base_gbot"
 ENT.PrintName	= "Antlion"
 ENT.Spawnable	= true
 
