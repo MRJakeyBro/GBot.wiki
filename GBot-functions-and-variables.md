@@ -1,13 +1,13 @@
 ```lua
 ENT.Teams
 ```
-‎‎ <img src="https://github.com/user-attachments/assets/5db07a22-e1ab-4e94-8e9a-6557d4842f23" width="16">
+‎‎ <img src="https://github.com/user-attachments/assets/5db07a22-e1ab-4e94-8e9a-6557d4842f23" width="16" i="serverclientvar.png">
 ^This is usually an array of strings i.e. for my antlion its: ENT.Teams = {"GBOT_EVIL", "GBOT_ALIEN"}.
 ***
 ```lua
 ENT.EyeHeight
 ```
-‎‎ <img src="https://github.com/user-attachments/assets/5db07a22-e1ab-4e94-8e9a-6557d4842f23" width="16">
+‎‎ <img src="https://github.com/user-attachments/assets/5db07a22-e1ab-4e94-8e9a-6557d4842f23" width="16" i="serverclientvar.png">>
 ^This is usually a number i.e. for my antlion its: 24.
 ***
 ```lua
@@ -34,7 +34,7 @@ its recommended to run this every frame.
 ```lua
 ENT:GetBestTarget(args)
 ```
-‎‎ <img src="https://github.com/user-attachments/assets/5db07a22-e1ab-4e94-8e9a-6557d4842f23" width="16">
+‎‎ <img src="https://github.com/user-attachments/assets/5db07a22-e1ab-4e94-8e9a-6557d4842f23" width="16" i="serverclientvar.png">>
 ^This also requires a lot more explaining, args is a dictionary and its possible arguments are:
  - TargetClass - An array which defaults to {"player"},
  - TargetTeams - An array which defaults to {}, this checks the same strings as ENT.Teams,
