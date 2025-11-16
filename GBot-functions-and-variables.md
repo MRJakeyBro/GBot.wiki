@@ -79,7 +79,7 @@ path, GBOT.Pathfind(ent, pos, args)
 GBOT.DrawPath(path)
 ```
 ‎‎ <img src="https://github.com/user-attachments/assets/8d149d8b-131e-4c00-87d3-22618db78ea6" width="16" i="serverclientfunc.png">
-^This is mainly internal + debug, takes in the same path input as GBOT.Pathfind outputs
+^This is mainly internal + debug, takes in the same path input as GBOT.Pathfind outputs.
 ***
 ```lua
 GBOT.EndControl(ent, plr)
