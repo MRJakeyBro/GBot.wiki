@@ -43,8 +43,8 @@ ENT:GetBestTarget(args)
 ENT:Activity(ACT)
 ```
 ^This will set the current activity (animation) to ACT which is usually https://wiki.facepunch.com/gmod/Enums/ACT but can be any number.
-
-***```lua
+***
+```lua
 ENT:Sequence(seq, spd[optional])
 ```
 ^This will set the current sequence (animation) to the input i.e. "walk" or "run" as string, usually defined by model so activity is recommended, spd is a number, not required though.
