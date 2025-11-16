@@ -32,7 +32,7 @@ ENT:Step(targetPos, args)
 its recommended to run this every frame.
 ***
 ```lua
-ENT:GetBestTarget(args)
+target, ENT:GetBestTarget(args)
 ```
 ‎‎ <img src="https://github.com/user-attachments/assets/8d149d8b-131e-4c00-87d3-22618db78ea6" width="16" i="serverclientfunc.png">
 ^This also requires a lot more explaining, args is a dictionary and its possible arguments are:
