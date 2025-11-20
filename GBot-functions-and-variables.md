@@ -26,14 +26,13 @@ ENT:PossessedTick(moveDir, plr)
 ENT:Step(targetPos, args)
 ```
 ‎‎ <img src="https://github.com/user-attachments/assets/3f7aa554-d533-4d47-ad82-1bf9acf25f1b" width="16" i="serverfunc.png">
-^This requires a lot more explaining, targetPos is usually a worldspace vector i.e. the player's / enemy's position, args however is a dectionary and its possible arguments are:
+^Recommended to run this every frame. This requires a lot more explaining, targetPos is usually a worldspace vector i.e. the player's / enemy's position, args however is a dectionary and its possible arguments are:
  - Speed - A number which defaults to 400,
  - Acceleration - A number which defaults to 800,
  - GoalTolerance - A number which defaults to 32,
  - PathType - A string which defaults to "Chase" but can also be "Follow",
  - LookAhead - A number which defaults to 4
  - Debug - Enables debug rendering, requires "developer 1"
-Its recommended to run this every frame.
 ***
 ```lua
 target, ENT:GetBestTarget(args)
