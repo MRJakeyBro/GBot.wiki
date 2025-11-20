@@ -41,7 +41,8 @@ target, ENT:GetBestTarget(args)
 ^This also requires a lot more explaining, args is a dictionary and its possible arguments are:
  - TargetClass - An array which defaults to {"player"},
  - TargetTeams - An array which defaults to {}, this checks the same strings as ENT.Teams,
- - LOS - A boolean which defaults to nil, this is Line Of Sight detection usually keep it true,
+ - noLOS - A boolean which defaults to nil, this is Line Of Sight detection usually keep it nil or false,
+ - noPOV - A boolean which defaults to nil, this is Point Of View (no targeting enemys behind the npc), usually keep it nil or false,
  - Health - A boolean which defaults to nil, this just makes it bias enemies with lower health,
  - ScoreMod(ent) - A function that returns score, targetable, defaults to nil, look at the template script to see how I used this
 ***
