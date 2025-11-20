@@ -33,7 +33,7 @@ ENT:Step(targetPos, args)
  - PathType - A string which defaults to "Chase" but can also be "Follow",
  - LookAhead - A number which defaults to 4
  - Debug - Enables debug rendering, requires "developer 1"
-its recommended to run this every frame.
+Its recommended to run this every frame.
 ***
 ```lua
 target, ENT:GetBestTarget(args)
