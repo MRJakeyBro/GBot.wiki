@@ -32,6 +32,7 @@ ENT:Step(targetPos, args)
  - GoalTolerance - A number which defaults to 32,
  - PathType - A string which defaults to "Chase" but can also be "Follow",
  - LookAhead - A number which defaults to 4
+ - Debug - Enables debug rendering, requires "developer 1"
 Its recommended to run this every frame.
 ***
 ```lua
